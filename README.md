@@ -33,7 +33,7 @@ Coding since 2018 and working professionally as a developer since 2022. I build 
 
 ### Also on my GitHub
 
-- **[Portfolio](https://github.com/viniciusNoleto/portfolio)** ([live](https://portfolio-swart-beta-48.vercel.app)): a one-page portfolio in Nuxt with a Three.js scene rendered as ASCII.
+- **[Portfolio](https://github.com/viniciusNoleto/portfolio)** ([live](https://vinicius-noleto-portfolio.vercel.app/)): a one-page portfolio in Nuxt with a Three.js scene rendered as ASCII.
 - **[Code Grimoire](https://github.com/viniciusNoleto/code-grimoire)**: my study notes for Laravel, React, Vue, Nuxt, Next.js, Go and SQL, written like a book with one page per chapter. Built with Nuxt 4 + Nuxt Content, and all the content is Markdown.
 
 ---
