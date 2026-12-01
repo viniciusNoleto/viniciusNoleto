@@ -3,7 +3,7 @@
 **Mid-Level Full Stack Developer** · Vue / Nuxt · Next.js / React · Laravel · TypeScript · PostgreSQL<br/>
 Boa Vista, Roraima, Brazil · Portuguese (native) · English (intermediate)
 
-Coding since 2018 and working professionally as a developer since 2022. I build web products end to end: typed frontends in **Nuxt** and **Next.js**, REST APIs in **Laravel** and Nitro/Node, **PostgreSQL** schemas, and the Docker setup that ships them. I grew from intern to mid-level Vue/Nuxt developer at [A&3 Tecnologia](https://ae3tecnologia.com.br/) and also worked as a full stack developer at [ITERAIMA](http://www.iteraima.rr.gov.br/). My public repos are where I go deeper on the full stack: real-time updates with Server-Sent Events, signed webhooks with retries, cookie-based auth with token rotation, a double-entry ledger in Go, and unit + E2E test suites.
+Coding since 2018 and working professionally as a developer since 2022. I build web products end to end: typed frontends in **Nuxt** and **Next.js**, REST APIs in **Laravel** and Nitro/Node, **PostgreSQL** schemas, and the Docker setup that ships them. Most recently, I was a full stack developer at [Mercado Eletrônico](https://institucional.me.com.br/), working on a large enterprise platform with Vue/Nuxt, React/Next.js and **Go**, and building **MCP servers** and AI chat features. Before that, I grew from intern to mid-level Vue/Nuxt developer at [A&3 Tecnologia](https://ae3tecnologia.com.br/). My public repos are where I go deeper on the full stack: real-time updates with Server-Sent Events, signed webhooks with retries, cookie-based auth with token rotation, a double-entry ledger in Go, and unit + E2E test suites.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinícius-nolêto-de-araújo/)
 [![Email](https://img.shields.io/badge/noleto.vinicius.a@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:noleto.vinicius.a@gmail.com)
@@ -19,6 +19,7 @@ Coding since 2018 and working professionally as a developer since 2022. I build 
 | **[Mocked Payment Gateway](https://github.com/viniciusNoleto/mocked-payment-gateway)** | A fake **Pix** provider for testing payment integrations: charges with BR Code, HMAC-signed webhooks with retries, and a live dashboard over SSE. | Nuxt 4 (Nitro) · PostgreSQL · Drizzle · Vitest · Playwright |
 | **[White Label Stock](https://github.com/viniciusNoleto/white-label-stock-api)** ([API](https://github.com/viniciusNoleto/white-label-stock-api) + [Web](https://github.com/viniciusNoleto/white-label-stock-web)) | An inventory system whose API is built as Controller → FormRequest → DTO → Action. It uses httpOnly cookie sessions with refresh-token rotation and locks rows while consuming stock. The web app is in three languages (pt-BR, es-MX, en-US). | **Laravel 13** · PHP 8.3+ · **Pest** · PostgreSQL · Angular SSR (signals) |
 | **[White Label Utility List](https://github.com/viniciusNoleto/white-label-utility-list)** | Admins define the data model at runtime, and the app generates the forms, filters and `.xlsx` export. Includes role-based access. | **Next.js 16** · TanStack Query · Zustand · Drizzle · Vitest |
+| **[Cross Poker](https://github.com/viniciusNoleto/cross-poker)** | An online card game for two teams of two, where plays are scored like poker hands with chips and multipliers. Partners can swap cards in secret, and all four players stay in sync over SSE. No login: you join with a nickname and a room code. It ships with full **observability**: OpenTelemetry traces, metrics and logs go through Grafana Alloy to Tempo, Prometheus and Loki, with game metrics, Grafana dashboards and alert rules. | **Next.js 16** · React 19 · PostgreSQL · Drizzle · Redis · OpenTelemetry · Grafana LGTM · Playwright |
 | **[Storyweaver](https://github.com/viniciusNoleto/storyweaver)** | A tabletop RPG manager with two screens. The game master sees every number, and the shared TV gets real-time updates over SSE. | **Next.js 16** · React 19 · PostgreSQL · Drizzle · Playwright |
 
 ### Research
@@ -51,6 +52,7 @@ Coding since 2018 and working professionally as a developer since 2022. I build 
 
 ## Experience
 
+- **[Mercado Eletrônico](https://institucional.me.com.br/)**: Mid-level Full Stack Developer
 - **[A&3 Tecnologia](https://ae3tecnologia.com.br/)**: Laravel / Vue intern → Junior III Vue developer → Mid-level I Vue / Nuxt developer
 - **[ITERAIMA](http://www.iteraima.rr.gov.br/)**, Roraima's state land and colonization institute: Full Stack Developer
 
